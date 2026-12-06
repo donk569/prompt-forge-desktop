@@ -13,3 +13,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# WorkBuddy 本机文件
+*[Ww][Oo][Rr][Kk][Bb][Uu][Dd][Dd][Yy]*
